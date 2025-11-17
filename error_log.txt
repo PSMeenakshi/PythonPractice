@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "I:/Meenakshi/Python/traceback.py", line 5, in <module>
+    raise Exception('This is an error message')
+Exception: This is an error message
